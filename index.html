@@ -67,6 +67,13 @@
 .brand-lockup-image{display:block;width:144px;height:44px;object-fit:contain;object-position:left center;flex-shrink:0}.wordmark{flex-shrink:0}
 @media(max-width:430px){.brand-lockup-image{width:102px;height:36px}}
 @media(max-width:359px){.brand-lockup-image{width:90px;height:34px}}
+
+/* Zorly 5: public discovery + four workspaces. */
+.v5{background:var(--surface);display:flex;flex-direction:column;min-height:100dvh}.shell-width{width:min(100%,1180px);padding-left:24px;padding-right:24px;margin:0 auto}.demo-top{background:var(--background);border-bottom:1px solid var(--border)}.demo-inner{display:flex;align-items:center;gap:12px;min-height:48px;flex-wrap:wrap}.demo-live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;white-space:nowrap}.demo-live>span{width:7px;height:7px;background:var(--success);border-radius:50%}.demo-inner .role-select select{height:36px;min-height:36px;border-radius:8px;font-size:13px}.demo-caption{font-size:12px;color:var(--textSecondary);margin-left:auto}.demo-inner .text-link{font-size:12px}.portal-header{background:var(--surface);border-bottom:1px solid var(--border)}.portal-header-inner{display:flex;align-items:center;min-height:72px;gap:30px}.portal-top-nav{display:flex;align-self:stretch;align-items:stretch}.portal-top-nav button{font-size:14px;padding:0 10px;border-bottom:2px solid transparent;color:var(--textSecondary)}.portal-top-nav .selected{border-bottom-color:var(--primary);color:var(--primaryHover);font-weight:600;background:transparent}.portal-actions{display:flex;gap:8px;align-items:center;margin-left:auto}.theme-toggle{width:44px;padding:0!important;font-size:20px}.portal-body{flex:1;min-width:0;padding-top:24px;padding-bottom:24px}.v5 .main{padding:0;margin:0;min-width:0;flex:1}.v5 .content{margin:0;max-width:none;min-width:0}.v5 .sidebar{position:static;inset:auto;width:216px;flex-shrink:0;border:1px solid var(--border);border-radius:12px;padding:16px;gap:12px;align-self:start}.cabinet-title{display:flex;flex-direction:column;gap:6px;padding:0 4px 8px}.cabinet-title strong{font-size:18px;line-height:24px}.cabinet-title small{font-size:11px;letter-spacing:.03em}.v5 .sidebar-foot{border-top:1px solid var(--border);padding-top:8px}.breadcrumb{font-size:12px;color:var(--textSecondary)}.portal-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--border);min-height:80px;padding-top:16px;padding-bottom:16px}.portal-footer img{width:96px;height:32px}.public-heading{padding:8px 0 12px;display:flex;flex-direction:column;gap:8px}.public-heading h1{font-size:clamp(24px,3vw,36px);line-height:1.2;max-width:800px}.section-kicker{color:var(--primaryHover);font-size:11px;font-weight:700;letter-spacing:.07em}.public-search{display:grid;gap:12px;align-items:end}.public-grid{display:grid;gap:12px;grid-template-columns:1fr}.public-card{border:1px solid var(--border);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}.company-head{display:flex;align-items:center;gap:10px;min-width:0;flex-wrap:wrap}.company-head div{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}.company-head .status{margin-left:auto}.company-mark{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;flex-shrink:0;background:var(--accent);color:var(--primaryHover);border-radius:10px;font-size:14px;font-weight:700}.job-name{font-size:18px;font-weight:650;text-align:left;line-height:24px;padding:0;min-height:44px;overflow-wrap:anywhere}.job-name:hover{color:var(--primaryHover)}.card-foot{margin-top:auto;border-top:1px solid var(--border);padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.card-foot .secondary{font-size:12px;padding:8px 12px;color:var(--primaryHover)}.public-detail,.profile-layout{display:grid;gap:16px;min-width:0;align-items:start}.public-detail hr{border:0;border-top:1px solid var(--border);width:100%}.company-profile .company-mark{width:56px;height:56px;font-size:20px}.verification-card .status{align-self:start}.metric-grid{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.metric{text-align:left;min-height:110px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}.metric>div{display:flex;justify-content:space-between;align-items:center}.metric strong{font-size:32px;line-height:36px}.metric span{color:var(--primaryHover)}.metric:hover{background:var(--background)}.v5 .results .vacancy{height:100%}.v5 .form{max-width:none}.v5 .panel:has(.detail){max-width:none}.v5 .nav-item{min-height:44px}.v5 .role-select select{max-width:none}.v5 .public-detail .panel{min-width:0}.v5 .record{overflow-wrap:anywhere}.v5 .portal-actions .secondary{white-space:nowrap}
+@media(min-width:640px){.public-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.public-search{grid-template-columns:2fr 1fr 1fr auto}.public-detail{grid-template-columns:minmax(0,2fr) minmax(220px,1fr)}}@media(min-width:1024px){.cabinet-body{display:flex;gap:24px;align-items:start}.public-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.profile-layout{grid-template-columns:minmax(0,1fr) 260px}.metric-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.v5 .catalog-layout{grid-template-columns:200px minmax(0,1fr)}.v5 .sidebar{display:flex}.v5 .portal-footer{margin-top:12px}}@media(max-width:1023px){.v5 .cabinet-body{padding-bottom:90px}.v5 .sidebar{display:none}.v5 .portal-footer{margin-bottom:64px}.v5 .mobile-subnav{display:flex}.v5 .public-body+.portal-footer{margin-bottom:0}}@media(max-width:639px){.shell-width{padding-left:12px;padding-right:12px}.demo-inner{gap:8px}.demo-caption{display:none}.demo-inner .text-link{margin-left:auto}.portal-header-inner{gap:8px;min-height:64px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}.portal-top-nav{order:3;width:100%;min-height:36px}.portal-actions{gap:4px}.portal-actions .secondary{padding:8px;font-size:12px}.portal-actions .theme-toggle{width:36px;min-height:36px}.portal-actions .secondary svg{display:none}.portal-header .brand-lockup-image{width:105px;height:36px}.metric-grid{grid-template-columns:1fr 1fr}.metric{padding:12px}.portal-footer{flex-wrap:wrap}.v5 .public-heading{padding:0}.v5 .portal-body{padding-top:16px}.public-card .company-head .status{margin-left:0}.demo-inner .role-select select{max-width:140px}.v5 .record{flex-wrap:wrap}}
+:root[data-theme=dark]{color-scheme:dark;--surface:#19191f;--background:#121217;--text:#f1f0f6;--textSecondary:#bab8c6;--textMuted:#a8a6b5;--border:#363541;--controlBorder:#777485;--accent:#312246;--primary:#7000FF;--primaryHover:#c79bff;--focus:#c79bff;--infoText:#e1ceff;--infoSurface:#312246;--successText:#95e4b1;--successSurface:#1c3828;--dangerText:#ffb5ac;--dangerSurface:#482427;--warningText:#f5dba0;--warningSurface:#3e3020} [data-theme=dark] .brand-lockup-image{background:#fff;border-radius:5px;padding:3px}[data-theme=dark] .primary:hover:not(:disabled){background:#5200bd}
+
+@media(min-width:640px) and (max-width:1023px){.public-search{grid-template-columns:repeat(2,minmax(0,1fr))}.public-search .field:first-child{grid-column:1/-1}}@media(min-width:1024px){.public-search{grid-template-columns:2fr 1fr 1fr 1fr auto}}
 </style></head><body><div id="root"></div><script>/*! For license information please see 6540.51c00e890179a4832552.js.LICENSE.txt */
 "use strict";(self["webpackChunk_jupyterlab_application_top"]=self["webpackChunk_jupyterlab_application_top"]||[]).push([[6540],{15287:(e,t)=>{var r=Symbol.for("react.element"),n=Symbol.for("react.portal"),o=Symbol.for("react.fragment"),u=Symbol.for("react.strict_mode"),a=Symbol.for("react.profiler"),c=Symbol.for("react.provider"),i=Symbol.for("react.context"),f=Symbol.for("react.forward_ref"),l=Symbol.for("react.suspense"),s=Symbol.for("react.memo"),p=Symbol.for("react.lazy"),y=Symbol.iterator;function d(e){if(null===e||"object"!==typeof e)return null;e=y&&e[y]||e["@@iterator"];return"function"===typeof e?e:null}var _={isMounted:function(){return!1},enqueueForceUpdate:function(){},enqueueReplaceState:function(){},enqueueSetState:function(){}},h=Object.assign,b={};function m(e,t,r){this.props=e;this.context=t;this.refs=b;this.updater=r||_}m.prototype.isReactComponent={};m.prototype.setState=function(e,t){if("object"!==typeof e&&"function"!==typeof e&&null!=e)throw Error("setState(...): takes an object of state variables to update or a function which returns an object of state variables.");this.updater.enqueueSetState(this,e,t,"setState")};m.prototype.forceUpdate=function(e){this.updater.enqueueForceUpdate(this,e,"forceUpdate")};function v(){}v.prototype=m.prototype;function S(e,t,r){this.props=e;this.context=t;this.refs=b;this.updater=r||_}var k=S.prototype=new v;k.constructor=S;h(k,m.prototype);k.isPureReactComponent=!0;var w=Array.isArray,E=Object.prototype.hasOwnProperty,$={current:null},R={key:!0,ref:!0,__self:!0,__source:!0};function C(e,t,n){var o,u={},a=null,c=null;if(null!=t)for(o in void 0!==t.ref&&(c=t.ref),void 0!==t.key&&(a=""+t.key),t)E.call(t,o)&&!R.hasOwnProperty(o)&&(u[o]=t[o]);var i=arguments.length-2;if(1===i)u.children=n;else if(1<i){for(var f=Array(i),l=0;l<i;l++)f[l]=arguments[l+2];u.children=f}if(e&&e.defaultProps)for(o in i=e.defaultProps,i)void 0===u[o]&&(u[o]=i[o]);return{$$typeof:r,type:e,key:a,ref:c,props:u,_owner:$.current}}function j(e,t){return{$$typeof:r,type:e.type,key:t,ref:e.ref,props:e.props,_owner:e._owner}}function g(e){return"object"===typeof e&&null!==e&&e.$$typeof===r}function O(e){var t={"=":"=0",":":"=2"};return"$"+e.replace(/[=:]/g,(function(e){return t[e]}))}var x=/\/+/g;function P(e,t){return"object"===typeof e&&null!==e&&null!=e.key?O(""+e.key):t.toString(36)}function I(e,t,o,u,a){var c=typeof e;if("undefined"===c||"boolean"===c)e=null;var i=!1;if(null===e)i=!0;else switch(c){case"string":case"number":i=!0;break;case"object":switch(e.$$typeof){case r:case n:i=!0}}if(i)return i=e,a=a(i),e=""===u?"."+P(i,0):u,w(a)?(o="",null!=e&&(o=e.replace(x,"$&/")+"/"),I(a,t,o,"",(function(e){return e}))):null!=a&&(g(a)&&(a=j(a,o+(!a.key||i&&i.key===a.key?"":(""+a.key).replace(x,"$&/")+"/")+e)),t.push(a)),1;i=0;u=""===u?".":u+":";if(w(e))for(var f=0;f<e.length;f++){c=e[f];var l=u+P(c,f);i+=I(c,t,o,l,a)}else if(l=d(e),"function"===typeof l)for(e=l.call(e),f=0;!(c=e.next()).done;)c=c.value,l=u+P(c,f++),i+=I(c,t,o,l,a);else if("object"===c)throw t=String(e),Error("Objects are not valid as a React child (found: "+("[object Object]"===t?"object with keys {"+Object.keys(e).join(", ")+"}":t)+"). If you meant to render a collection of children, use an array instead.");return i}function T(e,t,r){if(null==e)return e;var n=[],o=0;I(e,n,"","",(function(e){return t.call(r,e,o++)}));return n}function V(e){if(-1===e._status){var t=e._result;t=t();t.then((function(t){if(0===e._status||-1===e._status)e._status=1,e._result=t}),(function(t){if(0===e._status||-1===e._status)e._status=2,e._result=t}));-1===e._status&&(e._status=0,e._result=t)}if(1===e._status)return e._result.default;throw e._result}var A={current:null},D={transition:null},U={ReactCurrentDispatcher:A,ReactCurrentBatchConfig:D,ReactCurrentOwner:$};t.Children={map:T,forEach:function(e,t,r){T(e,(function(){t.apply(this,arguments)}),r)},count:function(e){var t=0;T(e,(function(){t++}));return t},toArray:function(e){return T(e,(function(e){return e}))||[]},only:function(e){if(!g(e))throw Error("React.Children.only expected to receive a single React element child.");return e}};t.Component=m;t.Fragment=o;t.Profiler=a;t.PureComponent=S;t.StrictMode=u;t.Suspense=l;t.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED=U;t.cloneElement=function(e,t,n){if(null===e||void 0===e)throw Error("React.cloneElement(...): The argument must be a React element, but you passed "+e+".");var o=h({},e.props),u=e.key,a=e.ref,c=e._owner;if(null!=t){void 0!==t.ref&&(a=t.ref,c=$.current);void 0!==t.key&&(u=""+t.key);if(e.type&&e.type.defaultProps)var i=e.type.defaultProps;for(f in t)E.call(t,f)&&!R.hasOwnProperty(f)&&(o[f]=void 0===t[f]&&void 0!==i?i[f]:t[f])}var f=arguments.length-2;if(1===f)o.children=n;else if(1<f){i=Array(f);for(var l=0;l<f;l++)i[l]=arguments[l+2];o.children=i}return{$$typeof:r,type:e.type,key:u,ref:a,props:o,_owner:c}};t.createContext=function(e){e={$$typeof:i,_currentValue:e,_currentValue2:e,_threadCount:0,Provider:null,Consumer:null,_defaultValue:null,_globalName:null};e.Provider={$$typeof:c,_context:e};return e.Consumer=e};t.createElement=C;t.createFactory=function(e){var t=C.bind(null,e);t.type=e;return t};t.createRef=function(){return{current:null}};t.forwardRef=function(e){return{$$typeof:f,render:e}};t.isValidElement=g;t.lazy=function(e){return{$$typeof:p,_payload:{_status:-1,_result:e},_init:V}};t.memo=function(e,t){return{$$typeof:s,type:e,compare:void 0===t?null:t}};t.startTransition=function(e){var t=D.transition;D.transition={};try{e()}finally{D.transition=t}};t.unstable_act=function(){throw Error("act(...) is not supported in production builds of React.")};t.useCallback=function(e,t){return A.current.useCallback(e,t)};t.useContext=function(e){return A.current.useContext(e)};t.useDebugValue=function(){};t.useDeferredValue=function(e){return A.current.useDeferredValue(e)};t.useEffect=function(e,t){return A.current.useEffect(e,t)};t.useId=function(){return A.current.useId()};t.useImperativeHandle=function(e,t,r){return A.current.useImperativeHandle(e,t,r)};t.useInsertionEffect=function(e,t){return A.current.useInsertionEffect(e,t)};t.useLayoutEffect=function(e,t){return A.current.useLayoutEffect(e,t)};t.useMemo=function(e,t){return A.current.useMemo(e,t)};t.useReducer=function(e,t,r){return A.current.useReducer(e,t,r)};t.useRef=function(e){return A.current.useRef(e)};t.useState=function(e){return A.current.useState(e)};t.useSyncExternalStore=function(e,t,r){return A.current.useSyncExternalStore(e,t,r)};t.useTransition=function(){return A.current.useTransition()};t.version="18.2.0"},96540:(e,t,r)=>{if(true){e.exports=r(15287)}else{}}}]);
 /*! For license information please see 961.29c067b15a524e556eed.js.LICENSE.txt */
@@ -84,6 +91,320 @@ exports.logoData = void 0;
 exports.logoData = "data:image/webp;base64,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";
 
 },
+"src/entities/governance.ts":function(require,module,exports){"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.normalize = exports.verifyLabels = exports.roleNames = exports.governanceSeed = void 0;
+const governanceSeed = () => ({ verifications: [], audit: [], readNotifications: [] });
+exports.governanceSeed = governanceSeed;
+exports.roleNames = { student: 'Студент', employer: 'Работодатель', university: 'Вуз', admin: 'Администратор' };
+exports.verifyLabels = { pending: 'Ожидает подтверждения', approved: 'Подтверждено', rejected: 'Отклонено' };
+const normalize = (s) => s.trim().toLocaleLowerCase();
+exports.normalize = normalize;
+
+},
+"src/features/portal.tsx":function(require,module,exports){"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.adminNav = exports.universityNav = void 0;
+exports.currentVerification = currentVerification;
+exports.notifications = notifications;
+exports.VerifyCard = VerifyCard;
+exports.Notices = Notices;
+exports.PublicCatalog = PublicCatalog;
+exports.GovernancePanel = GovernancePanel;
+exports.EmployerOverview = EmployerOverview;
+const react_1 = __importStar(require("react"));
+const domain_1 = require("../entities/domain");
+const governance_1 = require("../entities/governance");
+const repo = __importStar(require("../shared/api/repository"));
+const catalog_1 = require("./catalog");
+function currentVerification(s) { const r = s.resume; return s.verifications.find(v => v.studentId === r.studentId && v.name === r.displayName && (0, governance_1.normalize)(v.university) === (0, governance_1.normalize)(r.university) && v.field === r.field && v.year === r.year); }
+function notifications(s) { return [...s.verifications.filter(v => v.resolvedAt).map(v => ({ id: v.id + v.status, at: v.resolvedAt, title: governance_1.verifyLabels[v.status], detail: v.university + (v.comment ? ' · ' + v.comment : ''), path: '/resume' })), ...s.applications.flatMap(a => a.events.filter(e => e.actor === 'employer').map(e => { var _a; return ({ id: e.id, at: e.at, title: domain_1.statuses[e.to], detail: ((_a = s.vacancies.find(v => v.id === a.vacancyId)) === null || _a === void 0 ? void 0 : _a.title) || 'Вакансия', path: '/applications/' + a.id }); }))].sort((a, b) => b.at.localeCompare(a.at)); }
+function VerifyCard({ s, actor, act }) { const v = currentVerification(s); return react_1.default.createElement("section", { className: "panel stack verification-card" },
+    react_1.default.createElement("span", { className: "section-kicker" }, "\u041F\u0420\u041E\u0424\u0418\u041B\u042C"),
+    react_1.default.createElement("h2", null, "\u041F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u0438\u0435 \u043E\u0431\u0443\u0447\u0435\u043D\u0438\u044F"),
+    react_1.default.createElement("p", { className: "muted" }, "\u0412\u0443\u0437 \u043F\u0440\u043E\u0432\u0435\u0440\u044F\u0435\u0442 \u0438\u043C\u044F, \u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0438 \u043A\u0443\u0440\u0441. \u041E\u0442\u043A\u043B\u0438\u043A\u0430\u0442\u044C\u0441\u044F \u043C\u043E\u0436\u043D\u043E \u0438 \u0431\u0435\u0437 \u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u0438\u044F."),
+    react_1.default.createElement("span", { className: 'status ' + ((v === null || v === void 0 ? void 0 : v.status) === 'approved' ? 'success' : '') }, v ? governance_1.verifyLabels[v.status] : 'Не запрошено'),
+    (v === null || v === void 0 ? void 0 : v.comment) && react_1.default.createElement("p", null, v.comment),
+    react_1.default.createElement("button", { className: "primary", disabled: !s.resume.version || !!v && v.status !== 'rejected', onClick: () => act(() => repo.requestVerification(s, actor)) }, "\u0417\u0430\u043F\u0440\u043E\u0441\u0438\u0442\u044C \u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u0438\u0435"),
+    !s.resume.version && react_1.default.createElement("small", null, "\u0421\u043D\u0430\u0447\u0430\u043B\u0430 \u0441\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u0435 \u0440\u0435\u0437\u044E\u043C\u0435."),
+    react_1.default.createElement("small", null, "\u0414\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u043E\u043D\u043D\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430, \u043D\u0435 \u0440\u0435\u0430\u043B\u044C\u043D\u0430\u044F \u0432\u0435\u0440\u0438\u0444\u0438\u043A\u0430\u0446\u0438\u044F \u0432\u0443\u0437\u0430.")); }
+function Notices({ s, actor, act, go }) { const list = notifications(s); return react_1.default.createElement(react_1.default.Fragment, null,
+    react_1.default.createElement("div", { className: "page-head" },
+        react_1.default.createElement("h1", null, "\u0423\u0432\u0435\u0434\u043E\u043C\u043B\u0435\u043D\u0438\u044F"),
+        react_1.default.createElement("button", { className: "secondary", disabled: !list.some(n => !s.readNotifications.includes(n.id)), onClick: () => act(() => repo.readNotifications(s, actor, list.map(n => n.id))) }, "\u041E\u0442\u043C\u0435\u0442\u0438\u0442\u044C \u0432\u0441\u0435 \u043F\u0440\u043E\u0447\u0438\u0442\u0430\u043D\u043D\u044B\u043C\u0438")),
+    list.length ? react_1.default.createElement("div", { className: "record-list" }, list.map(n => react_1.default.createElement("button", { key: n.id, className: "record", onClick: () => act(() => repo.readNotifications(s, actor, [n.id]), () => go(n.path)) },
+        react_1.default.createElement("span", null,
+            react_1.default.createElement("strong", null, n.title),
+            react_1.default.createElement("small", null,
+                n.detail,
+                " \u00B7 ",
+                (0, domain_1.dateLabel)(n.at))),
+        !s.readNotifications.includes(n.id) && react_1.default.createElement("span", { className: "status" }, "\u041D\u043E\u0432\u043E\u0435")))) : react_1.default.createElement("div", { className: "panel empty" }, "\u041F\u043E\u043A\u0430 \u043D\u0435\u0442 \u0443\u0432\u0435\u0434\u043E\u043C\u043B\u0435\u043D\u0438\u0439.")); }
+const initials = (s) => s.replace(/^Demo\s+/i, '').split(/\s+/).slice(0, 2).map(x => x[0]).join('').toUpperCase();
+function CompanyMark({ name }) { return react_1.default.createElement("span", { className: "company-mark", "aria-hidden": "true" }, initials(name)); }
+function PublicCatalog({ s, actor, go, act, path, enter }) {
+    var _a;
+    const [q, setQ] = (0, react_1.useState)('');
+    const [type, setType] = (0, react_1.useState)('');
+    const [format, setFormat] = (0, react_1.useState)('');
+    const [city, setCity] = (0, react_1.useState)('');
+    const [sort, setSort] = (0, react_1.useState)('new');
+    const published = s.vacancies.filter(v => v.status === 'published');
+    const id = path.startsWith('/discover/job/') ? path.split('/')[3] : '';
+    const company = path.startsWith('/discover/company/') ? decodeURIComponent(path.split('/').slice(3).join('/')) : '';
+    const v = published.find(v => v.id === id);
+    const jobs = published.filter(v => company ? v.company === company : (!type || v.type === type) && (!format || v.format === format) && (!city || v.city === city) && [v.title, v.company, ...v.skills].join(' ').toLowerCase().includes(q.toLowerCase())).sort((a, b) => sort === 'salary' ? b.salaryMin - a.salaryMin : b.createdAt.localeCompare(a.createdAt));
+    const card = (v) => react_1.default.createElement("article", { className: "public-card", key: v.id },
+        react_1.default.createElement("div", { className: "company-head" },
+            react_1.default.createElement(CompanyMark, { name: v.company }),
+            react_1.default.createElement("div", null,
+                react_1.default.createElement("strong", null, v.company),
+                react_1.default.createElement("small", null, v.city)),
+            react_1.default.createElement("span", { className: "status" }, v.type)),
+        react_1.default.createElement("button", { className: "job-name", onClick: () => go('/discover/job/' + v.id) }, v.title),
+        react_1.default.createElement("div", { className: "salary" }, (0, domain_1.salary)(v)),
+        react_1.default.createElement("div", { className: "meta" },
+            v.format,
+            " \u00B7 ",
+            v.hours,
+            " \u0447/\u043D\u0435\u0434. \u00B7 ",
+            v.experienceRequired ? 'Нужен опыт' : 'Без опыта'),
+        react_1.default.createElement("div", { className: "skill-line" }, v.skills.map(domain_1.skillLabel).join(' · ')),
+        react_1.default.createElement("div", { className: "card-foot" },
+            react_1.default.createElement("small", null, (0, domain_1.dateLabel)(v.createdAt)),
+            react_1.default.createElement("button", { className: "secondary", onClick: () => go('/discover/job/' + v.id) }, "\u041F\u043E\u0434\u0440\u043E\u0431\u043D\u0435\u0435 \u2192")));
+    if (id)
+        return v ? react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement("button", { className: "back", onClick: () => go('/discover') }, "\u2190 \u041D\u0430\u0437\u0430\u0434 \u043A \u043A\u0430\u0442\u0430\u043B\u043E\u0433\u0443"),
+            react_1.default.createElement("div", { className: "public-detail" },
+                react_1.default.createElement("article", { className: "panel stack" },
+                    react_1.default.createElement("div", { className: "company-head" },
+                        react_1.default.createElement(CompanyMark, { name: v.company }),
+                        react_1.default.createElement("button", { className: "text-link", onClick: () => go('/discover/company/' + encodeURIComponent(v.company)) }, v.company),
+                        react_1.default.createElement("span", { className: "status" }, v.type)),
+                    react_1.default.createElement("h1", null, v.title),
+                    react_1.default.createElement(catalog_1.VacancyDetails, { v: v })),
+                react_1.default.createElement("aside", { className: "panel stack" },
+                    react_1.default.createElement("h2", null, "\u041E\u0442\u043A\u043B\u0438\u043A\u043D\u0443\u0442\u044C\u0441\u044F"),
+                    react_1.default.createElement("p", null,
+                        v.company,
+                        " \u00B7 ",
+                        v.city),
+                    react_1.default.createElement("button", { className: "primary", onClick: () => enter('/vacancies/' + v.id) }, actor === 'student' ? 'Перейти к отклику' : 'Открыть как студент'),
+                    react_1.default.createElement("hr", null),
+                    react_1.default.createElement(CompanyMark, { name: v.company }),
+                    react_1.default.createElement("strong", null, v.company),
+                    react_1.default.createElement("small", null, "\u0414\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u043E\u043D\u043D\u0430\u044F \u043A\u043E\u043C\u043F\u0430\u043D\u0438\u044F"),
+                    react_1.default.createElement("button", { className: "text-link", onClick: () => go('/discover/company/' + encodeURIComponent(v.company)) }, "\u041E \u043A\u043E\u043C\u043F\u0430\u043D\u0438\u0438 \u2192")))) : react_1.default.createElement("div", { className: "panel stack" },
+            react_1.default.createElement("h1", null, "\u0412\u0430\u043A\u0430\u043D\u0441\u0438\u044F \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u043D\u0430"),
+            react_1.default.createElement("button", { className: "secondary", onClick: () => go('/discover') }, "\u041A \u043A\u0430\u0442\u0430\u043B\u043E\u0433\u0443"));
+    return react_1.default.createElement(react_1.default.Fragment, null,
+        company ? react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement("button", { className: "back", onClick: () => go('/discover') }, "\u2190 \u041D\u0430\u0437\u0430\u0434 \u043A \u043A\u0430\u0442\u0430\u043B\u043E\u0433\u0443"),
+            react_1.default.createElement("div", { className: "panel company-head company-profile" },
+                react_1.default.createElement(CompanyMark, { name: company }),
+                react_1.default.createElement("div", null,
+                    react_1.default.createElement("h1", null, company),
+                    react_1.default.createElement("small", null,
+                        "\u0414\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u043E\u043D\u043D\u0430\u044F \u043A\u043E\u043C\u043F\u0430\u043D\u0438\u044F \u00B7 ",
+                        ((_a = published.find(x => x.company === company)) === null || _a === void 0 ? void 0 : _a.city) || 'Узбекистан'))),
+            react_1.default.createElement("h2", null, "\u041E\u0442\u043A\u0440\u044B\u0442\u044B\u0435 \u0432\u0430\u043A\u0430\u043D\u0441\u0438\u0438")) : react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement("div", { className: "public-heading" },
+                react_1.default.createElement("span", { className: "section-kicker" }, "ZORLY / \u0412\u041E\u0417\u041C\u041E\u0416\u041D\u041E\u0421\u0422\u0418"),
+                react_1.default.createElement("h1", null, "\u0420\u0430\u0431\u043E\u0442\u0430 \u0438 \u0441\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0438 \u0434\u043B\u044F \u0441\u0442\u0443\u0434\u0435\u043D\u0442\u043E\u0432"),
+                react_1.default.createElement("p", { className: "muted" }, "\u041D\u0430\u0439\u0434\u0438\u0442\u0435 \u043F\u0435\u0440\u0432\u0443\u044E \u0440\u0430\u0431\u043E\u0442\u0443 \u043F\u043E \u043D\u0430\u0432\u044B\u043A\u0430\u043C, \u0433\u043E\u0440\u043E\u0434\u0443 \u0438 \u0433\u0440\u0430\u0444\u0438\u043A\u0443. \u0412\u0441\u0435 \u043F\u0440\u0435\u0434\u043B\u043E\u0436\u0435\u043D\u0438\u044F \u0434\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u043E\u043D\u043D\u044B\u0435.")),
+            react_1.default.createElement("div", { className: "panel public-search" },
+                react_1.default.createElement("label", { className: "field" },
+                    "\u041F\u043E\u0438\u0441\u043A",
+                    react_1.default.createElement("input", { placeholder: "\u0414\u043E\u043B\u0436\u043D\u043E\u0441\u0442\u044C, \u043A\u043E\u043C\u043F\u0430\u043D\u0438\u044F, \u043D\u0430\u0432\u044B\u043A", value: q, onChange: e => setQ(e.target.value) })),
+                react_1.default.createElement("label", { className: "field" },
+                    "\u0422\u0438\u043F",
+                    react_1.default.createElement("select", { value: type, onChange: e => setType(e.target.value) },
+                        react_1.default.createElement("option", { value: "" }, "\u0412\u0441\u0435 \u0432\u043E\u0437\u043C\u043E\u0436\u043D\u043E\u0441\u0442\u0438"),
+                        Array.from(new Set(published.map(x => x.type))).map(t => react_1.default.createElement("option", { key: t }, t)))),
+                react_1.default.createElement("label", { className: "field" },
+                    "\u0424\u043E\u0440\u043C\u0430\u0442",
+                    react_1.default.createElement("select", { value: format, onChange: e => setFormat(e.target.value) },
+                        react_1.default.createElement("option", { value: "" }, "\u041B\u044E\u0431\u043E\u0439"),
+                        Array.from(new Set(published.map(x => x.format))).map(t => react_1.default.createElement("option", { key: t }, t)))),
+                react_1.default.createElement("label", { className: "field" },
+                    "\u0413\u043E\u0440\u043E\u0434",
+                    react_1.default.createElement("select", { value: city, onChange: e => setCity(e.target.value) },
+                        react_1.default.createElement("option", { value: "" }, "\u0412\u0441\u0435 \u0433\u043E\u0440\u043E\u0434\u0430"),
+                        Array.from(new Set(published.map(x => x.city))).map(t => react_1.default.createElement("option", { key: t }, t)))),
+                react_1.default.createElement("button", { className: "secondary", onClick: () => { setQ(''); setType(''); setFormat(''); setCity(''); setSort('new'); } }, "\u0421\u0431\u0440\u043E\u0441\u0438\u0442\u044C"))),
+        react_1.default.createElement("div", { className: "page-head" },
+            react_1.default.createElement("h2", null,
+                "\u041D\u0430\u0439\u0434\u0435\u043D\u043E: ",
+                jobs.length),
+            react_1.default.createElement("label", { className: "field" },
+                "\u0421\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u043A\u0430",
+                react_1.default.createElement("select", { value: sort, onChange: e => setSort(e.target.value) },
+                    react_1.default.createElement("option", { value: "new" }, "\u0421\u043D\u0430\u0447\u0430\u043B\u0430 \u043D\u043E\u0432\u044B\u0435"),
+                    react_1.default.createElement("option", { value: "salary" }, "\u041F\u043E \u0437\u0430\u0440\u043F\u043B\u0430\u0442\u0435")))),
+        jobs.length ? react_1.default.createElement("div", { className: "public-grid" }, jobs.map(card)) : react_1.default.createElement("div", { className: "panel empty" }, "\u041D\u0435\u0442 \u043F\u043E\u0434\u0445\u043E\u0434\u044F\u0449\u0438\u0445 \u0432\u0430\u043A\u0430\u043D\u0441\u0438\u0439."));
+}
+exports.universityNav = [['/university/overview', 'Обзор'], ['/university/requests', 'Запросы'], ['/university/processed', 'Обработанные'], ['/university/profile', 'Профиль вуза']];
+exports.adminNav = [['/admin/overview', 'Обзор'], ['/admin/students', 'Студенты'], ['/admin/employers', 'Работодатели'], ['/admin/universities', 'Университеты'], ['/admin/vacancies', 'Вакансии'], ['/admin/applications', 'Отклики'], ['/admin/verifications', 'Подтверждения'], ['/admin/roles', 'Роли и разрешения'], ['/admin/audit', 'Журнал действий']];
+function Metrics({ items, go }) { return react_1.default.createElement("div", { className: "metric-grid" }, items.map(m => react_1.default.createElement("button", { key: m.label, className: "panel metric", onClick: () => go(m.path) },
+    react_1.default.createElement("small", null, m.label),
+    react_1.default.createElement("div", null,
+        react_1.default.createElement("strong", null, m.n),
+        react_1.default.createElement("span", null, "\u2192"))))); }
+function GovernancePanel({ s, actor, go, act, path, university, setUniversity }) {
+    var _a, _b;
+    const [notes, setNotes] = (0, react_1.useState)({});
+    const universities = Array.from(new Set(['Демо-вуз', 'Демо университет технологий', ...s.verifications.map(v => v.university), ...(s.resume.university ? [s.resume.university] : [])]));
+    const companies = Array.from(new Set(s.vacancies.map(v => v.company)));
+    const mine = s.verifications.filter(v => (0, governance_1.normalize)(v.university) === (0, governance_1.normalize)(university));
+    const pending = mine.filter(v => v.status === 'pending');
+    const processed = mine.filter(v => v.status !== 'pending');
+    const section = path.split('/')[2];
+    const requests = (list, editable) => list.length ? react_1.default.createElement("div", { className: "stack" }, list.map(v => react_1.default.createElement("article", { className: "panel stack", key: v.id },
+        react_1.default.createElement("div", { className: "page-head" },
+            react_1.default.createElement("strong", null, v.name),
+            react_1.default.createElement("span", { className: 'status ' + (v.status === 'approved' ? 'success' : '') }, governance_1.verifyLabels[v.status])),
+        react_1.default.createElement("p", null,
+            v.university,
+            " \u00B7 ",
+            v.field,
+            " \u00B7 ",
+            v.year,
+            " \u043A\u0443\u0440\u0441"),
+        react_1.default.createElement("small", null, (0, domain_1.dateLabel)(v.requestedAt)),
+        v.comment && react_1.default.createElement("p", null, v.comment),
+        editable && v.status === 'pending' && react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement("label", { className: "field" },
+                "\u041A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0439 (\u043E\u0431\u044F\u0437\u0430\u0442\u0435\u043B\u0435\u043D \u043F\u0440\u0438 \u043E\u0442\u043A\u0430\u0437\u0435)",
+                react_1.default.createElement("input", { maxLength: 300, value: notes[v.id] || '', onChange: e => setNotes(x => ({ ...x, [v.id]: e.target.value })) })),
+            react_1.default.createElement("div", { className: "actions" },
+                react_1.default.createElement("button", { className: "primary", onClick: () => act(() => repo.resolveVerification(s, actor, university, v.id, true, notes[v.id] || '')) }, "\u041F\u043E\u0434\u0442\u0432\u0435\u0440\u0434\u0438\u0442\u044C \u043E\u0431\u0443\u0447\u0435\u043D\u0438\u0435"),
+                react_1.default.createElement("button", { className: "secondary", onClick: () => act(() => repo.resolveVerification(s, actor, university, v.id, false, notes[v.id] || '')) }, "\u041E\u0442\u043A\u043B\u043E\u043D\u0438\u0442\u044C")))))) : react_1.default.createElement("div", { className: "panel empty" }, "\u0417\u0430\u043F\u0440\u043E\u0441\u043E\u0432 \u043D\u0435\u0442.");
+    if (actor === 'university')
+        return react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement("div", { className: "page-head" },
+                react_1.default.createElement("h1", null, ((_a = exports.universityNav.find(x => x[0] === path)) === null || _a === void 0 ? void 0 : _a[1]) || 'Обзор'),
+                react_1.default.createElement("label", { className: "field" },
+                    "\u0414\u0435\u043C\u043E-\u0430\u043A\u043A\u0430\u0443\u043D\u0442 \u0432\u0443\u0437\u0430",
+                    react_1.default.createElement("select", { value: university, onChange: e => setUniversity(e.target.value) }, universities.map(x => react_1.default.createElement("option", { key: x }, x))))),
+            section === 'overview' ? react_1.default.createElement(react_1.default.Fragment, null,
+                react_1.default.createElement("div", { className: "panel stack" },
+                    react_1.default.createElement("h2", null, university),
+                    react_1.default.createElement("p", { className: "muted" }, "\u041F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 \u0437\u0430\u043F\u0440\u043E\u0441\u043E\u0432 \u0441\u0442\u0443\u0434\u0435\u043D\u0442\u043E\u0432, \u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u043D\u044B\u0445 \u0432 \u0432\u044B\u0431\u0440\u0430\u043D\u043D\u044B\u0439 \u0432\u0443\u0437."),
+                    react_1.default.createElement("button", { className: "primary", onClick: () => go('/university/requests') }, "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u0437\u0430\u043F\u0440\u043E\u0441\u044B")),
+                react_1.default.createElement(Metrics, { go: go, items: [{ label: 'Всего запросов', n: mine.length, path: '/university/requests' }, { label: 'Ожидают проверки', n: pending.length, path: '/university/requests' }, { label: 'Обработано', n: processed.length, path: '/university/processed' }] })) : section === 'requests' ? requests(pending, true) : section === 'processed' ? requests(processed, false) : react_1.default.createElement("div", { className: "panel stack" },
+                react_1.default.createElement("h2", null, university),
+                react_1.default.createElement("p", null, "\u0414\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u043E\u043D\u043D\u044B\u0439 \u0430\u043A\u043A\u0430\u0443\u043D\u0442 \u0443\u0447\u0435\u0431\u043D\u043E\u0433\u043E \u0437\u0430\u0432\u0435\u0434\u0435\u043D\u0438\u044F. \u0420\u0435\u0430\u043B\u044C\u043D\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 \u043F\u0440\u0438\u043D\u0430\u0434\u043B\u0435\u0436\u043D\u043E\u0441\u0442\u0438 \u043A \u0432\u0443\u0437\u0443 \u043E\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442.")));
+    return react_1.default.createElement(react_1.default.Fragment, null,
+        react_1.default.createElement("h1", null, ((_b = exports.adminNav.find(x => x[0] === path)) === null || _b === void 0 ? void 0 : _b[1]) || 'Обзор'),
+        section === 'overview' ? react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement("div", { className: "panel stack" },
+                react_1.default.createElement("h2", null, "\u0410\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 Zorly"),
+                react_1.default.createElement("p", { className: "muted" }, "\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u0435\u043B\u0438 \u0440\u0430\u0441\u0441\u0447\u0438\u0442\u0430\u043D\u044B \u043F\u043E \u0434\u0430\u043D\u043D\u044B\u043C \u0442\u0435\u043A\u0443\u0449\u0435\u0439 \u0434\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u0438.")),
+            react_1.default.createElement(Metrics, { go: go, items: [{ label: 'Студенты с резюме', n: Number(s.resume.version > 0), path: '/admin/students' }, { label: 'Компании в каталоге', n: companies.length, path: '/admin/employers' }, { label: 'Вакансии', n: s.vacancies.length, path: '/admin/vacancies' }, { label: 'Вузы (демо)', n: universities.length, path: '/admin/universities' }, { label: 'Отклики', n: s.applications.length, path: '/admin/applications' }, { label: 'Запросы вузам', n: s.verifications.length, path: '/admin/verifications' }] })) : section === 'students' ? react_1.default.createElement("div", { className: "panel stack" }, s.resume.version ? react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement("h2", null, s.resume.displayName),
+            react_1.default.createElement("p", null,
+                s.resume.university,
+                " \u00B7 ",
+                s.resume.field,
+                " \u00B7 ",
+                s.resume.year,
+                " \u043A\u0443\u0440\u0441"),
+            react_1.default.createElement("span", { className: "status" }, currentVerification(s) ? governance_1.verifyLabels[currentVerification(s).status] : 'Не подтверждено')) : react_1.default.createElement("p", null, "\u041D\u0435\u0442 \u0437\u0430\u043F\u043E\u043B\u043D\u0435\u043D\u043D\u043E\u0433\u043E \u0440\u0435\u0437\u044E\u043C\u0435.")) : section === 'employers' ? react_1.default.createElement("div", { className: "record-list" }, companies.map(c => react_1.default.createElement("button", { className: "record", key: c, onClick: () => go('/discover/company/' + encodeURIComponent(c)) },
+            react_1.default.createElement("span", null,
+                react_1.default.createElement("strong", null, c),
+                react_1.default.createElement("small", null,
+                    s.vacancies.filter(v => v.company === c).length,
+                    " \u0432\u0430\u043A\u0430\u043D\u0441\u0438\u0439")),
+            react_1.default.createElement("span", null, "\u2192")))) : section === 'universities' ? react_1.default.createElement("div", { className: "record-list" }, universities.map(u => react_1.default.createElement("div", { className: "record", key: u },
+            react_1.default.createElement("span", null,
+                react_1.default.createElement("strong", null, u),
+                react_1.default.createElement("small", null,
+                    s.verifications.filter(v => (0, governance_1.normalize)(v.university) === (0, governance_1.normalize)(u)).length,
+                    " \u0437\u0430\u043F\u0440\u043E\u0441\u043E\u0432"))))) : section === 'vacancies' ? react_1.default.createElement("div", { className: "stack" }, s.vacancies.map(v => react_1.default.createElement("article", { className: "panel page-head", key: v.id },
+            react_1.default.createElement("div", null,
+                react_1.default.createElement("strong", null, v.title),
+                react_1.default.createElement("p", { className: "muted" },
+                    v.company,
+                    " \u00B7 ",
+                    v.status === 'published' ? 'Опубликована' : 'Закрыта')),
+            react_1.default.createElement("button", { className: "secondary", onClick: () => { if (confirm(v.status === 'published' ? 'Закрыть вакансию для новых откликов?' : 'Восстановить вакансию?'))
+                    act(() => repo.moderateVacancy(s, actor, v.id, v.status === 'published')); } }, v.status === 'published' ? 'Закрыть вакансию' : 'Восстановить')))) : section === 'applications' ? react_1.default.createElement("div", { className: "record-list" }, s.applications.length ? s.applications.map(a => { var _a; return react_1.default.createElement("div", { className: "record", key: a.id },
+            react_1.default.createElement("span", null,
+                react_1.default.createElement("strong", null, a.snapshot.displayName),
+                react_1.default.createElement("small", null, (_a = s.vacancies.find(v => v.id === a.vacancyId)) === null || _a === void 0 ? void 0 : _a.title)),
+            react_1.default.createElement("span", { className: "status" }, domain_1.statuses[a.status])); }) : react_1.default.createElement("div", { className: "panel empty" }, "\u041E\u0442\u043A\u043B\u0438\u043A\u043E\u0432 \u043F\u043E\u043A\u0430 \u043D\u0435\u0442.")) : section === 'verifications' ? requests(s.verifications, false) : section === 'roles' ? react_1.default.createElement("div", { className: "panel stack" },
+            react_1.default.createElement("h2", null, "\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043D\u0438\u044F \u0434\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u043E\u043D\u043D\u044B\u0445 \u0440\u043E\u043B\u0435\u0439"),
+            react_1.default.createElement("p", { className: "muted" }, "\u041F\u0440\u0430\u0432\u0438\u043B\u0430 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0439 \u043F\u0440\u043E\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F \u0432 \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u043E\u043C \u0440\u0435\u043F\u043E\u0437\u0438\u0442\u043E\u0440\u0438\u0438, \u043D\u043E \u044D\u0442\u043E \u043D\u0435 \u0441\u0435\u0440\u0432\u0435\u0440\u043D\u0430\u044F \u0430\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F."),
+            Object.entries({ student: 'Резюме, отклики, задания и запросы вузам', employer: 'Публикация, отбор и проверка заданий', university: 'Обработка запросов своего вуза', admin: 'Просмотр данных, закрытие и восстановление вакансий, журнал' }).map(([k, v]) => react_1.default.createElement("div", { className: "record", key: k },
+                react_1.default.createElement("strong", null, governance_1.roleNames[k]),
+                react_1.default.createElement("span", null, v)))) : react_1.default.createElement("div", { className: "record-list" }, s.audit.length ? s.audit.map(e => react_1.default.createElement("div", { key: e.id, className: "record" },
+            react_1.default.createElement("span", null,
+                react_1.default.createElement("strong", null, e.action),
+                react_1.default.createElement("small", null,
+                    e.target,
+                    " \u00B7 ",
+                    governance_1.roleNames[e.actor],
+                    " \u00B7 ",
+                    (0, domain_1.dateLabel)(e.at))))) : react_1.default.createElement("div", { className: "panel empty" }, "\u0414\u0435\u0439\u0441\u0442\u0432\u0438\u0439 \u043C\u043E\u0434\u0435\u0440\u0430\u0446\u0438\u0438 \u0438 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0438 \u043F\u043E\u043A\u0430 \u043D\u0435\u0442.")));
+}
+function EmployerOverview({ s, go, path }) { const companies = Array.from(new Set(s.vacancies.map(v => v.company))); return path.endsWith('/profile') ? react_1.default.createElement(react_1.default.Fragment, null,
+    react_1.default.createElement("h1", null, "\u041F\u0440\u043E\u0444\u0438\u043B\u044C \u0440\u0430\u0431\u043E\u0442\u043E\u0434\u0430\u0442\u0435\u043B\u044F"),
+    react_1.default.createElement("div", { className: "panel stack" },
+        react_1.default.createElement("h2", null, "\u0414\u0435\u043C\u043E-\u0440\u0430\u0431\u043E\u0442\u043E\u0434\u0430\u0442\u0435\u043B\u044C"),
+        react_1.default.createElement("p", { className: "muted" }, "\u0412 \u0442\u0435\u043A\u0443\u0449\u0435\u0439 \u0434\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u0438 \u043E\u0434\u0438\u043D \u0430\u043A\u043A\u0430\u0443\u043D\u0442 \u0443\u043F\u0440\u0430\u0432\u043B\u044F\u0435\u0442 \u0432\u0441\u0435\u043C\u0438 \u0442\u0435\u0441\u0442\u043E\u0432\u044B\u043C\u0438 \u043A\u043E\u043C\u043F\u0430\u043D\u0438\u044F\u043C\u0438. \u041E\u0442\u0434\u0435\u043B\u044C\u043D\u044B\u0445 \u0437\u0430\u0449\u0438\u0449\u0451\u043D\u043D\u044B\u0445 \u0430\u043A\u043A\u0430\u0443\u043D\u0442\u043E\u0432 \u043F\u043E\u043A\u0430 \u043D\u0435\u0442."),
+        react_1.default.createElement("h2", null, "\u041A\u043E\u043C\u043F\u0430\u043D\u0438\u0438 \u0432 \u043A\u0430\u0442\u0430\u043B\u043E\u0433\u0435"),
+        react_1.default.createElement("div", { className: "record-list" }, companies.map(c => react_1.default.createElement("button", { className: "record", key: c, onClick: () => go('/discover/company/' + encodeURIComponent(c)) },
+            react_1.default.createElement("strong", null, c),
+            react_1.default.createElement("span", null, "\u2192")))))) : react_1.default.createElement(react_1.default.Fragment, null,
+    react_1.default.createElement("h1", null, "\u041E\u0431\u0437\u043E\u0440 \u0440\u0430\u0431\u043E\u0442\u043E\u0434\u0430\u0442\u0435\u043B\u044F"),
+    react_1.default.createElement("div", { className: "panel page-head" },
+        react_1.default.createElement("div", null,
+            react_1.default.createElement("h2", null, "\u041F\u043E\u0434\u0431\u043E\u0440 \u0441\u0442\u0443\u0434\u0435\u043D\u0442\u043E\u0432"),
+            react_1.default.createElement("p", { className: "muted" }, "\u0423\u043F\u0440\u0430\u0432\u043B\u044F\u0439\u0442\u0435 \u0432\u0430\u043A\u0430\u043D\u0441\u0438\u044F\u043C\u0438 \u0438 \u043E\u0442\u043A\u043B\u0438\u043A\u0430\u043C\u0438 \u0442\u0435\u043A\u0443\u0449\u0435\u0439 \u0434\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u0438.")),
+        react_1.default.createElement("button", { className: "primary", onClick: () => go('/employer/vacancies/new') }, "\u0421\u043E\u0437\u0434\u0430\u0442\u044C \u0432\u0430\u043A\u0430\u043D\u0441\u0438\u044E")),
+    react_1.default.createElement(Metrics, { go: go, items: [{ label: 'Все вакансии', n: s.vacancies.length, path: '/employer/vacancies' }, { label: 'Активные вакансии', n: s.vacancies.filter(v => v.status === 'published').length, path: '/employer/vacancies' }, { label: 'Отклики', n: s.applications.length, path: '/employer/candidates' }] }),
+    react_1.default.createElement("h2", null, "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435 \u043E\u0442\u043A\u043B\u0438\u043A\u0438"),
+    react_1.default.createElement("div", { className: "record-list" }, s.applications.length ? s.applications.slice(-5).reverse().map(a => { var _a; return react_1.default.createElement("button", { className: "record", key: a.id, onClick: () => go('/employer/applications/' + a.id) },
+        react_1.default.createElement("span", null,
+            react_1.default.createElement("strong", null, a.snapshot.displayName),
+            react_1.default.createElement("small", null, (_a = s.vacancies.find(v => v.id === a.vacancyId)) === null || _a === void 0 ? void 0 : _a.title)),
+        react_1.default.createElement("span", { className: "status" }, domain_1.statuses[a.status])); }) : react_1.default.createElement("div", { className: "panel empty" }, "\u041F\u043E\u043A\u0430 \u043D\u0435\u0442 \u043E\u0442\u043A\u043B\u0438\u043A\u043E\u0432."))); }
+
+},
 "src/entities/domain.ts":function(require,module,exports){"use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.match = exports.questionSeed = exports.workweek = exports.mins = exports.hm = exports.dateLabel = exports.salary = exports.money = exports.skillLabel = exports.skills = exports.clone = exports.uuid = exports.weekdays = exports.statuses = exports.ORG = exports.STUDENT = void 0;
@@ -92,6 +413,7 @@ exports.schedule = schedule;
 exports.validateWindows = validateWindows;
 exports.validateResume = validateResume;
 exports.validateVacancy = validateVacancy;
+const governance_1 = require("./governance");
 const modules_1 = require("./modules");
 exports.STUDENT = '00000000-0000-4000-8000-000000000001', exports.ORG = '00000000-0000-4000-8000-000000000002';
 exports.statuses = { submitted: 'Отклик отправлен', screening: 'На рассмотрении', assessment_requested: 'Тест назначен', assessment_submitted: 'Тест сдан', interview_invited: 'Выберите время', interview_scheduled: 'Собеседование назначено', rejected: 'Отказ', withdrawn: 'Отклик отозван' };
@@ -117,7 +439,7 @@ exports.mins = mins;
 const workweek = (start = 840, end = 1080) => [0, 1, 2, 3, 4].map(weekday => ({ weekday, start, end }));
 exports.workweek = workweek;
 exports.questionSeed = [{ prompt: 'Какой оператор SQL фильтрует строки?', options: ['WHERE', 'ORDER BY', 'SELECT'], key: 0 }, { prompt: 'Какая функция Excel суммирует значения?', options: ['AVERAGE', 'SUM', 'COUNT'], key: 1 }, { prompt: 'Как убрать дубликаты строк результата SQL?', options: ['GROUP', 'LIMIT', 'DISTINCT'], key: 2 }];
-function seed() { const clock = new Date().toISOString(); const list = [['Ассистент финансового отдела', 'Demo Finance', '3000000', 'Офис', '25', 'excel, финансовый анализ', 'Стажировка'], ['Junior Frontend Developer', 'Demo Digital', '4000000', 'Удалённо', '30', 'react, typescript', 'Вакансия'], ['Стажёр по BI-аналитике', 'Demo Metrics', '2200000', 'Гибрид', '20', 'sql, power bi', 'Стажировка'], ['Ассистент операционного отдела', 'Demo Operations', '2700000', 'Офис', '20', 'excel, коммуникация', 'Вакансия'], ['Стажёр QA', 'Demo Quality', '2300000', 'Гибрид', '20', 'html, тестирование', 'Стажировка'], ['Junior Python Developer', 'Demo Systems', '3500000', 'Удалённо', '25', 'python, sql', 'Вакансия']]; return { ...(0, modules_1.moduleSeed)(), schemaVersion: 3, clock, vacancies: list.map((x, i) => ({ id: `00000000-0000-4000-8000-${String(100 + i).padStart(12, '0')}`, orgId: exports.ORG, title: x[0], company: x[1], salaryMin: +x[2], salaryMax: null, city: 'Ташкент', format: x[3], hours: +x[4], skills: (0, exports.skills)(x[5]), type: x[6], experienceRequired: i === 5, windows: (0, exports.workweek)(), description: 'Оплачиваемая позиция для начинающего специалиста. Работа с задачами команды под руководством наставника.', deadline: new Date(Date.now() + 30 * 86400000).toISOString().slice(0, 10), questions: (0, exports.clone)(exports.questionSeed), status: 'published', createdAt: new Date(Date.parse(clock) - i * 86400000).toISOString() })), resume: { studentId: exports.STUDENT, version: 0, displayName: '', university: '', year: 1, field: '', city: 'Ташкент', skills: [], weeklyCapacity: 25, availability: (0, exports.workweek)(840, 1140), portfolio: '' }, saved: [], applications: [] }; }
+function seed() { const clock = new Date().toISOString(); const list = [['Ассистент финансового отдела', 'Demo Finance', '3000000', 'Офис', '25', 'excel, финансовый анализ', 'Стажировка'], ['Junior Frontend Developer', 'Demo Digital', '4000000', 'Удалённо', '30', 'react, typescript', 'Вакансия'], ['Стажёр по BI-аналитике', 'Demo Metrics', '2200000', 'Гибрид', '20', 'sql, power bi', 'Стажировка'], ['Ассистент операционного отдела', 'Demo Operations', '2700000', 'Офис', '20', 'excel, коммуникация', 'Вакансия'], ['Стажёр QA', 'Demo Quality', '2300000', 'Гибрид', '20', 'html, тестирование', 'Стажировка'], ['Junior Python Developer', 'Demo Systems', '3500000', 'Удалённо', '25', 'python, sql', 'Вакансия']]; return { ...(0, modules_1.moduleSeed)(), ...(0, governance_1.governanceSeed)(), schemaVersion: 3, clock, vacancies: list.map((x, i) => ({ id: `00000000-0000-4000-8000-${String(100 + i).padStart(12, '0')}`, orgId: exports.ORG, title: x[0], company: x[1], salaryMin: +x[2], salaryMax: null, city: 'Ташкент', format: x[3], hours: +x[4], skills: (0, exports.skills)(x[5]), type: x[6], experienceRequired: i === 5, windows: (0, exports.workweek)(), description: 'Оплачиваемая позиция для начинающего специалиста. Работа с задачами команды под руководством наставника.', deadline: new Date(Date.now() + 30 * 86400000).toISOString().slice(0, 10), questions: (0, exports.clone)(exports.questionSeed), status: 'published', createdAt: new Date(Date.parse(clock) - i * 86400000).toISOString() })), resume: { studentId: exports.STUDENT, version: 0, displayName: '', university: '', year: 1, field: '', city: 'Ташкент', skills: [], weeklyCapacity: 25, availability: (0, exports.workweek)(840, 1140), portfolio: '' }, saved: [], applications: [] }; }
 function schedule(r, v) { if (!r.version || !v.windows.length)
     return 'unknown'; if (!r.availability.length)
     return 'conflict'; if (r.weeklyCapacity < v.hours)
@@ -186,6 +508,11 @@ exports.closeProject = closeProject;
 exports.applyProject = applyProject;
 exports.projectTransition = projectTransition;
 exports.toggleOpportunity = toggleOpportunity;
+exports.requestVerification = requestVerification;
+exports.resolveVerification = resolveVerification;
+exports.moderateVacancy = moderateVacancy;
+exports.readNotifications = readNotifications;
+const governance_1 = require("../../entities/governance");
 const modules_1 = require("../../entities/modules");
 const domain_1 = require("../../entities/domain");
 exports.KEY = 'zorly.demo.v4';
@@ -193,8 +520,8 @@ function load() { try {
     const raw = localStorage.getItem(exports.KEY);
     if (!raw)
         return { state: (0, domain_1.seed)(), warning: '' };
-    const s = { ...(0, modules_1.moduleSeed)(), ...JSON.parse(raw) };
-    if (s.schemaVersion !== 3 || !Array.isArray(s.vacancies) || !Array.isArray(s.applications) || !Array.isArray(s.saved) || !s.resume || !s.clock || !Array.isArray(s.resume.skills) || !Array.isArray(s.resume.availability) || s.vacancies.some(v => !v.id || !Array.isArray(v.skills) || !Array.isArray(v.questions) || !Array.isArray(v.windows)) || s.applications.some(a => !a.id || !a.snapshot || !Array.isArray(a.events) || !Array.isArray(a.slots) || !Array.isArray(a.questions)))
+    const s = { ...(0, modules_1.moduleSeed)(), ...(0, governance_1.governanceSeed)(), ...JSON.parse(raw) };
+    if (s.schemaVersion !== 3 || !Array.isArray(s.verifications) || !Array.isArray(s.audit) || !Array.isArray(s.readNotifications) || !Array.isArray(s.vacancies) || !Array.isArray(s.applications) || !Array.isArray(s.saved) || !s.resume || !s.clock || !Array.isArray(s.resume.skills) || !Array.isArray(s.resume.availability) || s.vacancies.some(v => !v.id || !Array.isArray(v.skills) || !Array.isArray(v.questions) || !Array.isArray(v.windows)) || s.applications.some(a => !a.id || !a.snapshot || !Array.isArray(a.events) || !Array.isArray(a.slots) || !Array.isArray(a.questions)))
         throw Error();
     return { state: s, warning: '' };
 }
@@ -268,6 +595,11 @@ else if (to === 'revision' || to === 'completed') {
 else
     guard(false); x.status = to; }); }
 function toggleOpportunity(s, role, id) { return mutate(s, role, d => { guard(role === 'student' && modules_1.opportunities.some(x => x.id === id)); d.savedOpportunities = d.savedOpportunities.includes(id) ? d.savedOpportunities.filter(x => x !== id) : [...d.savedOpportunities, id]; }); }
+function governanceMutate(s, actor, action, target, fn) { const d = (0, domain_1.clone)(s); fn(d); d.audit.unshift({ id: (0, domain_1.uuid)(), at: new Date().toISOString(), actor, action, target }); return persist(d); }
+function requestVerification(s, actor) { return governanceMutate(s, actor, 'Запрошено подтверждение', s.resume.university, d => { guard(actor === 'student' && d.resume.version, 'Сначала сохраните резюме.'); const r = d.resume; guard(!d.verifications.some(v => v.studentId === r.studentId && v.name === r.displayName && (0, governance_1.normalize)(v.university) === (0, governance_1.normalize)(r.university) && v.field === r.field && v.year === r.year && v.status !== 'rejected'), 'Запрос уже существует.'); d.verifications.unshift({ id: (0, domain_1.uuid)(), studentId: r.studentId, name: r.displayName, university: r.university, field: r.field, year: r.year, status: 'pending', requestedAt: new Date().toISOString() }); }); }
+function resolveVerification(s, actor, university, id, approve, comment) { return governanceMutate(s, actor, approve ? 'Обучение подтверждено' : 'Запрос отклонён', id, d => { const v = d.verifications.find(x => x.id === id); guard(actor === 'university' && (v === null || v === void 0 ? void 0 : v.status) === 'pending' && (0, governance_1.normalize)(v.university) === (0, governance_1.normalize)(university), 'Запрос недоступен этому вузу.'); guard(approve || comment.trim(), 'Укажите причину отказа.'); v.status = approve ? 'approved' : 'rejected'; v.resolvedAt = new Date().toISOString(); v.comment = comment.trim().slice(0, 300); }); }
+function moderateVacancy(s, actor, id, close) { return governanceMutate(s, actor, close ? 'Вакансия закрыта модератором' : 'Вакансия восстановлена модератором', id, d => { const v = d.vacancies.find(x => x.id === id); guard(actor === 'admin' && v && v.status === (close ? 'published' : 'closed'), 'Действие недоступно.'); v.status = close ? 'closed' : 'published'; }); }
+function readNotifications(s, actor, ids) { guard(actor === 'student'); return persist({ ...(0, domain_1.clone)(s), readNotifications: Array.from(new Set([...s.readNotifications, ...ids])) }); }
 
 },
 "src/features/forms.tsx":function(require,module,exports){"use strict";
@@ -351,6 +683,14 @@ function ResumeForm({ value, save }) { const [r, set] = (0, react_1.useState)(()
                 react_1.default.createElement("option", null, "\u041D\u0443\u043A\u0443\u0441"))),
         react_1.default.createElement(exports.Field, { label: "\u0414\u043E\u0441\u0442\u0443\u043F\u043D\u043E \u0447\u0430\u0441\u043E\u0432 \u0432 \u043D\u0435\u0434\u0435\u043B\u044E" },
             react_1.default.createElement("input", { required: true, type: "number", min: "1", max: "40", value: r.weeklyCapacity, onChange: e => update('weeklyCapacity', +e.target.value) }))),
+    react_1.default.createElement(exports.Field, { label: "\u042F\u0437\u044B\u043A\u0438" },
+        react_1.default.createElement("input", { maxLength: 160, value: r.languages || '', onChange: e => update('languages', e.target.value), placeholder: "O\u2018zbek, \u0420\u0443\u0441\u0441\u043A\u0438\u0439, English B2" })),
+    react_1.default.createElement(exports.Field, { label: "\u041F\u0440\u0435\u0434\u043F\u043E\u0447\u0442\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0439 \u0444\u043E\u0440\u043C\u0430\u0442" },
+        react_1.default.createElement("select", { value: r.preferredFormat || '', onChange: e => update('preferredFormat', e.target.value) },
+            react_1.default.createElement("option", { value: "" }, "\u041B\u044E\u0431\u043E\u0439"),
+            react_1.default.createElement("option", null, "\u041E\u0444\u0438\u0441"),
+            react_1.default.createElement("option", null, "\u0413\u0438\u0431\u0440\u0438\u0434"),
+            react_1.default.createElement("option", null, "\u0423\u0434\u0430\u043B\u0451\u043D\u043D\u043E"))),
     react_1.default.createElement(exports.Field, { label: "\u041D\u0430\u0432\u044B\u043A\u0438 \u0447\u0435\u0440\u0435\u0437 \u0437\u0430\u043F\u044F\u0442\u0443\u044E" },
         react_1.default.createElement("input", { required: true, value: skill, maxLength: 300, onChange: e => setSkill(e.target.value), placeholder: "Excel, SQL" })),
     react_1.default.createElement(exports.Field, { label: "\u0421\u0441\u044B\u043B\u043A\u0430 \u043D\u0430 \u043F\u043E\u0440\u0442\u0444\u043E\u043B\u0438\u043E (\u043D\u0435\u043E\u0431\u044F\u0437\u0430\u0442\u0435\u043B\u044C\u043D\u043E)" },
@@ -884,6 +1224,8 @@ var __importStar = (this && this.__importStar) || (function () {
 Object.defineProperty(exports, "__esModule", { value: true });
 const react_1 = __importStar(require("react"));
 const branding_1 = require("./branding");
+const governance_1 = require("./entities/governance");
+const portal_1 = require("./features/portal");
 const lucide_react_1 = require("lucide-react");
 const domain_1 = require("./entities/domain");
 const modules_1 = require("./features/modules");
@@ -892,7 +1234,7 @@ const repo = __importStar(require("./shared/api/repository"));
 const catalog_1 = require("./features/catalog");
 const forms_1 = require("./features/forms");
 const initial = repo.load();
-const home = (r) => r === 'student' ? '/vacancies' : '/employer/vacancies';
+const home = (r) => r === 'student' ? '/vacancies' : r === 'employer' ? '/employer/vacancies' : r === 'university' ? '/university/overview' : '/admin/overview';
 const getPath = () => location.hash.slice(1) || '/';
 function StatusLabel({ status }) { return react_1.default.createElement("span", { className: 'status ' + (status === 'interview_scheduled' ? 'success' : status === 'rejected' || status === 'withdrawn' ? 'neutral' : '') }, domain_1.statuses[status]); }
 function ResumeView({ r }) { return react_1.default.createElement("dl", { className: "facts" },
@@ -913,6 +1255,12 @@ function ResumeView({ r }) { return react_1.default.createElement("dl", { classN
     react_1.default.createElement("dd", null,
         r.weeklyCapacity,
         " \u0447/\u043D\u0435\u0434."),
+    r.languages && react_1.default.createElement(react_1.default.Fragment, null,
+        react_1.default.createElement("dt", null, "\u042F\u0437\u044B\u043A\u0438"),
+        react_1.default.createElement("dd", null, r.languages)),
+    r.preferredFormat && react_1.default.createElement(react_1.default.Fragment, null,
+        react_1.default.createElement("dt", null, "\u0424\u043E\u0440\u043C\u0430\u0442"),
+        react_1.default.createElement("dd", null, r.preferredFormat)),
     react_1.default.createElement("dt", null, "\u0412\u0435\u0440\u0441\u0438\u044F"),
     react_1.default.createElement("dd", null, r.version),
     r.portfolio && react_1.default.createElement(react_1.default.Fragment, null,
@@ -953,12 +1301,25 @@ function Booking({ a, submit }) { const [id, set] = (0, react_1.useState)(''); r
 function Brand() { return react_1.default.createElement("img", { className: "brand-lockup-image", src: branding_1.logoData, alt: "Zorly", width: 144, height: 44 }); }
 function App() {
     const [s, setS] = (0, react_1.useState)(initial.state);
-    const [role, setRole] = (0, react_1.useState)(() => { try {
-        return localStorage.getItem('zorly.role') === 'employer' ? 'employer' : 'student';
+    const [actor, setRole] = (0, react_1.useState)(() => { try {
+        const r = localStorage.getItem('zorly.role');
+        return Object.keys(governance_1.roleNames).includes(r) ? r : 'student';
     }
     catch (_a) {
         return 'student';
     } });
+    const role = actor === 'employer' ? 'employer' : 'student';
+    const [university, setUniversity] = (0, react_1.useState)('Демо-вуз');
+    const [dark, setDark] = (0, react_1.useState)(() => { try {
+        return localStorage.getItem('zorly.theme') === 'dark';
+    }
+    catch (_a) {
+        return false;
+    } });
+    (0, react_1.useEffect)(() => { document.documentElement.dataset.theme = dark ? 'dark' : 'light'; try {
+        localStorage.setItem('zorly.theme', dark ? 'dark' : 'light');
+    }
+    catch (_a) { } }, [dark]);
     const [path, setPath] = (0, react_1.useState)(getPath);
     const [filters, setFilters] = (0, react_1.useState)({ ...catalog_1.defaults });
     const [error, setError] = (0, react_1.useState)(initial.warning);
@@ -977,12 +1338,16 @@ function App() {
     catch (_a) {
         setError('Хранилище недоступно. Данные не сохранятся после перезагрузки.');
     } }, []);
-    (0, react_1.useEffect)(() => { if (path === '/' || (role === 'student' && path.startsWith('/employer')) || (role === 'employer' && !path.startsWith('/employer')))
-        go(home(role)); }, [role, path]);
-    function changeRole(r) { try {
+    (0, react_1.useEffect)(() => { if (path === '/') {
+        go('/discover');
+        return;
+    } if (path.startsWith('/discover'))
+        return; const ok = actor === 'student' ? !/^\/(employer|university|admin)(\/|$)/.test(path) : path.startsWith('/' + actor + '/'); if (!ok)
+        go(home(actor)); }, [actor, path]);
+    function changeRole(r, p = home(r)) { try {
         localStorage.setItem('zorly.role', r);
     }
-    catch (_a) { } setRole(r); go(home(r)); }
+    catch (_a) { } setRole(r); go(p); }
     function act(fn, after) { try {
         const next = fn();
         setS(next);
@@ -995,11 +1360,16 @@ function App() {
         return false;
     } }
     function transit(a, to, payload) { return act(() => repo.transition(s, role, a.id, to, payload), () => setNotice(domain_1.statuses[to])); }
-    const student = role === 'student';
+    const student = actor === 'student';
+    const publicPage = path === '/' || path.startsWith('/discover');
+    const governance = actor === 'university' || actor === 'admin';
+    const otherNav = actor === 'university' ? portal_1.universityNav : portal_1.adminNav;
+    const shared = { s, actor, go, act };
+    const unread = (0, portal_1.notifications)(s).filter(n => !s.readNotifications.includes(n.id)).length;
     const module = path.includes('/plan') ? 'PLAN' : path.includes('/earn') ? 'EARN' : 'GROW';
     const modules = [{ p: student ? '/plan' : '/employer/plan', t: 'PLAN', label: 'Учёба и время', I: lucide_react_1.CalendarDays }, { p: student ? '/earn' : '/employer/earn', t: 'EARN', label: 'Заработок', I: lucide_react_1.Wallet }, { p: home(role), t: 'GROW', label: 'Карьера', I: lucide_react_1.GraduationCap }];
     const effective = (0, modules_2.effectiveResume)(s);
-    const nav = student ? [{ p: '/vacancies', t: 'Вакансии', I: lucide_react_1.Briefcase }, { p: '/saved', t: 'Избранное', I: lucide_react_1.Bookmark }, { p: '/applications', t: 'Отклики', I: lucide_react_1.FileText }, { p: '/resume', t: 'Резюме', I: lucide_react_1.UserRound }, { p: '/opportunities', t: 'Гранты и стипендии', I: lucide_react_1.GraduationCap }] : [{ p: '/employer/vacancies', t: 'Мои вакансии', I: lucide_react_1.Briefcase }, { p: '/employer/candidates', t: 'Кандидаты', I: lucide_react_1.Users }];
+    const nav = student ? [{ p: '/vacancies', t: 'Вакансии', I: lucide_react_1.Briefcase }, { p: '/saved', t: 'Избранное', I: lucide_react_1.Bookmark }, { p: '/applications', t: 'Отклики', I: lucide_react_1.FileText }, { p: '/resume', t: 'Резюме', I: lucide_react_1.UserRound }, { p: '/opportunities', t: 'Гранты и стипендии', I: lucide_react_1.GraduationCap }, { p: '/notifications', t: 'Уведомления' + (unread ? ' (' + unread + ')' : ''), I: lucide_react_1.FileText }] : [{ p: '/employer/overview', t: 'Обзор', I: lucide_react_1.Users }, { p: '/employer/vacancies', t: 'Мои вакансии', I: lucide_react_1.Briefcase }, { p: '/employer/candidates', t: 'Кандидаты', I: lucide_react_1.Users }, { p: '/employer/profile', t: 'Мой профиль', I: lucide_react_1.UserRound }];
     const vId = path.startsWith('/employer/vacancies/') ? path.split('/')[3] : path.startsWith('/vacancies/') ? path.split('/')[2] : null;
     const v = s.vacancies.find(x => x.id === vId);
     const aId = path.startsWith('/employer/applications/') ? path.split('/')[3] : /^\/(applications|assessments|interviews)\//.test(path) ? path.split('/')[2] : null;
@@ -1018,7 +1388,15 @@ function App() {
                 x.snapshot.skills.map(domain_1.skillLabel).join(', '))),
         react_1.default.createElement(StatusLabel, { status: x.status })); })) : react_1.default.createElement("div", { className: "panel empty" }, "\u041F\u043E\u043A\u0430 \u043D\u0435\u0442 \u043E\u0442\u043A\u043B\u0438\u043A\u043E\u0432.");
     let content = null;
-    if (module === 'PLAN')
+    if (publicPage)
+        content = react_1.default.createElement(portal_1.PublicCatalog, { ...shared, path: path, enter: p => changeRole('student', p) });
+    else if (governance)
+        content = react_1.default.createElement(portal_1.GovernancePanel, { ...shared, path: path, university: university, setUniversity: setUniversity });
+    else if (actor === 'employer' && ['/employer/overview', '/employer/profile'].includes(path))
+        content = react_1.default.createElement(portal_1.EmployerOverview, { ...shared, path: path });
+    else if (student && path === '/notifications')
+        content = react_1.default.createElement(portal_1.Notices, { ...shared });
+    else if (module === 'PLAN')
         content = react_1.default.createElement(modules_1.Plan, { key: role, s: s, role: role, act: act, go: go });
     else if (module === 'EARN')
         content = react_1.default.createElement(modules_1.Earn, { key: role, s: s, role: role, act: act, go: go });
@@ -1051,13 +1429,15 @@ function App() {
     else if (student && path === '/resume')
         content = react_1.default.createElement(react_1.default.Fragment, null,
             react_1.default.createElement("h1", null, "\u041C\u043E\u0451 \u0440\u0435\u0437\u044E\u043C\u0435"),
-            react_1.default.createElement(forms_1.ResumeForm, { key: s.resume.version, value: s.resume, save: r => { if (!act(() => repo.saveResume(s, role, r), () => { if (returnTo) {
-                    go(returnTo);
-                    setReturnTo('');
-                }
-                else
-                    setNotice('Резюме сохранено'); }))
-                    throw Error('Не удалось сохранить резюме.'); } }));
+            react_1.default.createElement("div", { className: "profile-layout" },
+                react_1.default.createElement(forms_1.ResumeForm, { key: s.resume.version, value: s.resume, save: r => { if (!act(() => repo.saveResume(s, role, r), () => { if (returnTo) {
+                        go(returnTo);
+                        setReturnTo('');
+                    }
+                    else
+                        setNotice('Резюме сохранено'); }))
+                        throw Error('Не удалось сохранить резюме.'); } }),
+                react_1.default.createElement(portal_1.VerifyCard, { ...shared })));
     else if (student && path === '/applications')
         content = react_1.default.createElement(react_1.default.Fragment, null,
             react_1.default.createElement("h1", null, "\u041E\u0442\u043A\u043B\u0438\u043A\u0438"),
@@ -1138,7 +1518,9 @@ function App() {
                     react_1.default.createElement(StatusLabel, { status: a.status })),
                 !student && react_1.default.createElement(react_1.default.Fragment, null,
                     react_1.default.createElement("h2", null, "\u0420\u0435\u0437\u044E\u043C\u0435 \u043D\u0430 \u043C\u043E\u043C\u0435\u043D\u0442 \u043E\u0442\u043A\u043B\u0438\u043A\u0430"),
-                    react_1.default.createElement(ResumeView, { r: a.snapshot })),
+                    react_1.default.createElement(ResumeView, { r: a.snapshot }),
+                    s.verifications.some(v => v.status === 'approved' && v.studentId === a.snapshot.studentId && v.name === a.snapshot.displayName && (0, governance_1.normalize)(v.university) === (0, governance_1.normalize)(a.snapshot.university) && v.field === a.snapshot.field && v.year === a.snapshot.year) ? react_1.default.createElement("div", null,
+                        react_1.default.createElement("span", { className: "status success" }, "\u041E\u0431\u0443\u0447\u0435\u043D\u0438\u0435 \u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u043E (\u0434\u0435\u043C\u043E)")) : react_1.default.createElement("small", null, "\u041E\u0431\u0443\u0447\u0435\u043D\u0438\u0435 \u043D\u0435 \u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u043E \u0434\u043B\u044F \u044D\u0442\u043E\u0439 \u0432\u0435\u0440\u0441\u0438\u0438 \u043F\u0440\u043E\u0444\u0438\u043B\u044F.")),
                 a.score !== null && react_1.default.createElement("section", null,
                     react_1.default.createElement("h2", null, "\u0420\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442 \u0442\u0435\u0441\u0442\u0430"),
                     react_1.default.createElement("strong", { className: "score" },
@@ -1176,53 +1558,65 @@ function App() {
         content = react_1.default.createElement("div", { className: "panel empty" },
             react_1.default.createElement("h1", null, "\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u0430 \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D\u0430"),
             react_1.default.createElement("button", { className: "primary", onClick: () => go(home(role)) }, "\u041D\u0430 \u0433\u043B\u0430\u0432\u043D\u0443\u044E"));
-    return react_1.default.createElement("div", { className: "app" },
-        react_1.default.createElement("aside", { className: "sidebar" },
-            react_1.default.createElement("button", { className: "wordmark", "aria-label": "Zorly", onClick: () => go(home(role)) },
-                react_1.default.createElement(Brand, null)),
-            react_1.default.createElement("nav", { className: "module-menu", "aria-label": "\u041C\u043E\u0434\u0443\u043B\u0438" }, modules.map(({ p, t, label, I }) => react_1.default.createElement("button", { key: t, className: "nav-item module-nav " + (module === t ? "current" : ""), onClick: () => go(p) },
-                react_1.default.createElement(I, { size: 20 }),
-                react_1.default.createElement("span", null,
-                    react_1.default.createElement("strong", null, t),
-                    react_1.default.createElement("small", null, label))))),
-            module === 'GROW' && react_1.default.createElement("nav", { "aria-label": "\u041A\u0430\u0440\u044C\u0435\u0440\u0430" }, nav.map(({ p, t, I }) => react_1.default.createElement("button", { key: p, className: 'nav-item ' + (path === p || path.startsWith(p + '/') ? 'current' : ''), onClick: () => go(p) },
-                react_1.default.createElement(I, { size: 20 }),
-                t))),
-            react_1.default.createElement("div", { className: "sidebar-foot" },
-                react_1.default.createElement("small", null, "\u0414\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u043E\u043D\u043D\u044B\u0439 \u0440\u0435\u0436\u0438\u043C"),
-                react_1.default.createElement("button", { className: "text-link", onClick: () => { if (confirm('Сбросить все изменения демонстрации?'))
-                        act(repo.reset, () => { setFilters({ ...catalog_1.defaults }); go(home(role)); }); } }, "\u0421\u0431\u0440\u043E\u0441\u0438\u0442\u044C \u0434\u0435\u043C\u043E"))),
-        react_1.default.createElement("header", { className: "header" },
-            react_1.default.createElement("button", { className: "wordmark mobile-brand", "aria-label": "Zorly", onClick: () => go(home(role)) },
-                react_1.default.createElement(Brand, null)),
-            react_1.default.createElement("span", { className: "demo-label" }, "\u0414\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u044F \u00B7 \u0432\u044B\u043C\u044B\u0448\u043B\u0435\u043D\u043D\u044B\u0435 \u0434\u0430\u043D\u043D\u044B\u0435"),
-            react_1.default.createElement("div", { className: "header-actions" },
+    return react_1.default.createElement("div", { className: "app v5" },
+        react_1.default.createElement("div", { className: "demo-top" },
+            react_1.default.createElement("div", { className: "shell-width demo-inner" },
+                react_1.default.createElement("span", { className: "demo-live" },
+                    react_1.default.createElement("span", null),
+                    " \u0414\u0435\u043C\u043E-\u0440\u0435\u0436\u0438\u043C"),
                 react_1.default.createElement("label", { className: "role-select" },
                     react_1.default.createElement("span", { className: "sr-only" }, "\u0420\u043E\u043B\u044C"),
-                    react_1.default.createElement("select", { "aria-label": "\u0420\u043E\u043B\u044C", value: role, onChange: e => changeRole(e.target.value) },
-                        react_1.default.createElement("option", { value: "student" }, "\u0421\u0442\u0443\u0434\u0435\u043D\u0442"),
-                        react_1.default.createElement("option", { value: "employer" }, "\u0420\u0430\u0431\u043E\u0442\u043E\u0434\u0430\u0442\u0435\u043B\u044C"))),
-                react_1.default.createElement("span", { className: "city" },
-                    react_1.default.createElement(lucide_react_1.MapPin, { size: 16 }),
-                    " \u0422\u0430\u0448\u043A\u0435\u043D\u0442"))),
-        react_1.default.createElement("main", { className: "main" },
-            react_1.default.createElement("div", { className: "content" },
-                react_1.default.createElement("div", { className: "mobile-demo" },
-                    react_1.default.createElement("span", null, "\u0414\u0435\u043C\u043E \u00B7 \u0432\u044B\u043C\u044B\u0448\u043B\u0435\u043D\u043D\u044B\u0435 \u0434\u0430\u043D\u043D\u044B\u0435"),
-                    react_1.default.createElement("button", { className: "text-link", onClick: () => { if (confirm('Сбросить все изменения демонстрации?'))
-                            act(repo.reset, () => { setFilters({ ...catalog_1.defaults }); go(home(role)); }); } }, "\u0421\u0431\u0440\u043E\u0441\u0438\u0442\u044C")),
-                error && react_1.default.createElement("div", { className: "global-message error", role: "alert" },
-                    error,
-                    react_1.default.createElement("button", { className: "quiet", "aria-label": "\u0417\u0430\u043A\u0440\u044B\u0442\u044C \u043E\u0448\u0438\u0431\u043A\u0443", onClick: () => setError('') }, "\u00D7")),
-                notice && react_1.default.createElement("div", { className: "global-message success", role: "status" },
-                    notice,
-                    react_1.default.createElement("button", { className: "quiet", "aria-label": "\u0417\u0430\u043A\u0440\u044B\u0442\u044C \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0435", onClick: () => setNotice('') }, "\u00D7")),
-                module === 'GROW' && react_1.default.createElement("nav", { className: "mobile-subnav", "aria-label": "\u041A\u0430\u0440\u044C\u0435\u0440\u0430" }, nav.map(({ p, t }) => react_1.default.createElement("button", { key: p, className: 'chip ' + (path === p || path.startsWith(p + '/') ? 'selected' : ''), onClick: () => go(p) }, t))),
-                content)),
-        react_1.default.createElement("nav", { className: "bottom-nav", "aria-label": "\u041C\u043E\u0434\u0443\u043B\u0438" }, modules.map(({ p, t, label, I }) => react_1.default.createElement("button", { key: p, className: module === t ? 'current' : '', onClick: () => go(p) },
+                    react_1.default.createElement("select", { "aria-label": "\u0420\u043E\u043B\u044C", value: actor, onChange: e => changeRole(e.target.value) }, Object.entries(governance_1.roleNames).map(([r, t]) => react_1.default.createElement("option", { key: r, value: r }, t)))),
+                react_1.default.createElement("span", { className: "demo-caption" }, "\u0411\u0435\u0437 \u0440\u0435\u0430\u043B\u044C\u043D\u043E\u0439 \u0430\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u0438 \u00B7 \u0432\u044B\u043C\u044B\u0448\u043B\u0435\u043D\u043D\u044B\u0435 \u0434\u0430\u043D\u043D\u044B\u0435"),
+                react_1.default.createElement("button", { className: "text-link", onClick: () => { if (confirm('Сбросить все изменения демонстрации?'))
+                        act(repo.reset, () => { setFilters({ ...catalog_1.defaults }); go(home(actor)); }); } }, "\u0421\u0431\u0440\u043E\u0441\u0438\u0442\u044C \u0434\u0435\u043C\u043E"))),
+        react_1.default.createElement("header", { className: "portal-header" },
+            react_1.default.createElement("div", { className: "shell-width portal-header-inner" },
+                react_1.default.createElement("button", { className: "wordmark", "aria-label": "Zorly", onClick: () => go('/discover') },
+                    react_1.default.createElement(Brand, null)),
+                react_1.default.createElement("nav", { className: "portal-top-nav", "aria-label": "\u041E\u0441\u043D\u043E\u0432\u043D\u043E\u0435" },
+                    react_1.default.createElement("button", { className: publicPage ? 'selected' : '', onClick: () => go('/discover') }, "\u0412\u043E\u0437\u043C\u043E\u0436\u043D\u043E\u0441\u0442\u0438")),
+                react_1.default.createElement("div", { className: "portal-actions" },
+                    react_1.default.createElement("button", { className: "secondary theme-toggle", "aria-label": dark ? 'Светлая тема' : 'Тёмная тема', onClick: () => setDark(!dark) }, dark ? '☀' : '☾'),
+                    react_1.default.createElement("button", { className: 'secondary ' + (!publicPage ? 'selected' : ''), onClick: () => go(home(actor)) },
+                        react_1.default.createElement(lucide_react_1.UserRound, { size: 18 }),
+                        " \u041B\u0438\u0447\u043D\u044B\u0439 \u043A\u0430\u0431\u0438\u043D\u0435\u0442")))),
+        react_1.default.createElement("div", { className: 'shell-width portal-body ' + (publicPage ? 'public-body' : 'cabinet-body') },
+            !publicPage && react_1.default.createElement("aside", { className: "sidebar" },
+                react_1.default.createElement("div", { className: "cabinet-title" },
+                    react_1.default.createElement("small", null, "\u041B\u0418\u0427\u041D\u042B\u0419 \u041A\u0410\u0411\u0418\u041D\u0415\u0422"),
+                    react_1.default.createElement("strong", null, governance_1.roleNames[actor])),
+                governance ? react_1.default.createElement("nav", { "aria-label": "\u0420\u0430\u0437\u0434\u0435\u043B\u044B \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u0430" }, otherNav.map(([p, t]) => react_1.default.createElement("button", { key: p, className: 'nav-item ' + (p === path ? 'current' : ''), onClick: () => go(p) }, t))) : react_1.default.createElement(react_1.default.Fragment, null,
+                    react_1.default.createElement("nav", { className: "module-menu", "aria-label": "\u041C\u043E\u0434\u0443\u043B\u0438" }, modules.map(({ p, t, label, I }) => react_1.default.createElement("button", { key: t, className: "nav-item module-nav " + (module === t ? "current" : ""), onClick: () => go(p) },
+                        react_1.default.createElement(I, { size: 20 }),
+                        react_1.default.createElement("span", null,
+                            react_1.default.createElement("strong", null, t),
+                            react_1.default.createElement("small", null, label))))),
+                    module === 'GROW' && react_1.default.createElement("nav", { "aria-label": "\u041A\u0430\u0440\u044C\u0435\u0440\u0430" }, nav.map(({ p, t, I }) => react_1.default.createElement("button", { key: p, className: 'nav-item ' + (path === p || path.startsWith(p + '/') ? 'current' : ''), onClick: () => go(p) },
+                        react_1.default.createElement(I, { size: 20 }),
+                        t)))),
+                react_1.default.createElement("div", { className: "sidebar-foot" },
+                    react_1.default.createElement("button", { className: "nav-item", onClick: () => go('/discover') }, "\u2190 \u041F\u0443\u0431\u043B\u0438\u0447\u043D\u044B\u0439 \u0441\u0430\u0439\u0442"))),
+            react_1.default.createElement("main", { className: "main" },
+                react_1.default.createElement("div", { className: "content" },
+                    !publicPage && react_1.default.createElement("div", { className: "breadcrumb" },
+                        "\u041B\u0438\u0447\u043D\u044B\u0439 \u043A\u0430\u0431\u0438\u043D\u0435\u0442 / ",
+                        governance_1.roleNames[actor]),
+                    error && react_1.default.createElement("div", { className: "global-message error", role: "alert" },
+                        error,
+                        react_1.default.createElement("button", { className: "quiet", "aria-label": "\u0417\u0430\u043A\u0440\u044B\u0442\u044C \u043E\u0448\u0438\u0431\u043A\u0443", onClick: () => setError('') }, "\u00D7")),
+                    notice && react_1.default.createElement("div", { className: "global-message success", role: "status" },
+                        notice,
+                        react_1.default.createElement("button", { className: "quiet", "aria-label": "\u0417\u0430\u043A\u0440\u044B\u0442\u044C \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0435", onClick: () => setNotice('') }, "\u00D7")),
+                    !publicPage && (governance ? react_1.default.createElement("nav", { className: "mobile-subnav", "aria-label": "\u0420\u0430\u0437\u0434\u0435\u043B\u044B \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u0430" }, otherNav.map(([p, t]) => react_1.default.createElement("button", { key: p, className: 'chip ' + (p === path ? 'selected' : ''), onClick: () => go(p) }, t))) : module === 'GROW' && react_1.default.createElement("nav", { className: "mobile-subnav", "aria-label": "\u041A\u0430\u0440\u044C\u0435\u0440\u0430" }, nav.map(({ p, t }) => react_1.default.createElement("button", { key: p, className: 'chip ' + (path === p || path.startsWith(p + '/') ? 'selected' : ''), onClick: () => go(p) }, t)))),
+                    content))),
+        !publicPage && !governance && react_1.default.createElement("nav", { className: "bottom-nav", "aria-label": "\u041C\u043E\u0434\u0443\u043B\u0438" }, modules.map(({ p, t, label, I }) => react_1.default.createElement("button", { key: p, className: module === t ? 'current' : '', onClick: () => go(p) },
             react_1.default.createElement(I, { size: 20 }),
             react_1.default.createElement("strong", null, t),
-            react_1.default.createElement("span", null, label)))));
+            react_1.default.createElement("span", null, label)))),
+        react_1.default.createElement("footer", { className: "shell-width portal-footer" },
+            react_1.default.createElement(Brand, null),
+            react_1.default.createElement("small", null, "\u0423\u0447\u0435\u0431\u043D\u043E\u0435 \u0434\u0435\u043C\u043E. \u0412\u0441\u0435 \u0434\u0430\u043D\u043D\u044B\u0435 \u0432\u044B\u043C\u044B\u0448\u043B\u0435\u043D\u044B. \u041D\u0435 \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439 \u0441\u0435\u0440\u0432\u0438\u0441 Uzum.")));
 }
 exports.default = App;
 
